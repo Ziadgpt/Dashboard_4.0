@@ -1,0 +1,7 @@
+[theme]
+base="dark"
+primaryColor="#00ff99"        # neon green (profit)
+backgroundColor="#0d0d0d"     # dark exchange-style
+secondaryBackgroundColor="#1a1a1a"
+textColor="#f2f2f2"
+font="sans serif"
